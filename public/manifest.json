@@ -1,0 +1,33 @@
+{
+  "id": "01a28680-1bde-734e-9eaf-516d09c3f79d",
+  "name": "monitor-switch",
+  "version": "0.1.0",
+  "description": "Turn one of your PC's monitors off or back on in Windows with one tap, so your windows move to the other screen while that monitor shows another computer.",
+  "icon": "icon.svg",
+  "settings": "settings.html",
+  "config": [
+    {
+      "type": "string",
+      "data": {
+        "key": "monitor",
+        "label": "Monitor name",
+        "description": "Part of the name Windows shows for the monitor to switch, in Settings > Display > Advanced display. Not case sensitive.",
+        "minLength": 1,
+        "maxLength": 64,
+        "default": "AW2721D"
+      }
+    }
+  ],
+  "permissions": [],
+  "art": {
+    "heroPx": 248,
+    "thumbPx": 96
+  },
+  "extension": {
+    "entry": "extension/desktop.mjs",
+    "permissions": [
+      "run:powershell.exe"
+    ],
+    "api": 1
+  }
+}
